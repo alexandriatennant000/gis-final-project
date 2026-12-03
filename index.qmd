@@ -1,0 +1,19 @@
+---
+title: "GIS Final Project: Benthic Monitoring NCRMP Sites within the Virgin Islands Marine Protected Area"
+author: "Alexandria Tennant"
+format: 
+  html:
+    theme: cosmo
+    toc: true
+    code-fold: true
+---
+
+## Objective
+
+The purpose of this map is to show the locations of National Coral Reef Monitoring Program (NCRMP) benthic survey sites around St. John and distinguish which sites fall within the boundaries of Virgin Islands National Park versus those located outside the park in surrounding waters. By separating sites inside the Marine Protected Area (MPA) from those in surrounding waters, we can better understand how much of the park's reef habitat is included in regional monitoring efforts.
+
+## Spatial Analysis & Map
+
+The map below illustrates the spatial relationship between benthic monitoring sites and the Virgin Islands National Park boundary:
+
+![Locations of 2021 National Coral Reef Monitoring Program (NCRMP) benthic monitoring sites around St. John in relation to the boundaries of Virgin Islands National Park. There are 13 sites that fall within the park boundary, illustrating coverage within the marine protected area versus the surrounding sites in the territory.](vi_mpa_sites.jpg)
